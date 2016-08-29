@@ -18,6 +18,6 @@
 
 [ISC2 Exam Simulator](https://examrange.com/store/isc2-certifications.html)
 
-[SANS Exam Simulator](https://examrange.com/store/sans-certifications.html)
+[SANS Exam Simulator](https://examrange.com/store/sans-simulator.html)
 
 [VMware Exam Simulator](https://examrange.com/store/vmware-certifications.html)
